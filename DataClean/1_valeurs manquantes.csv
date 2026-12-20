@@ -1,0 +1,21 @@
+ID_Commande,Produit,Quantité,Prix_Unitaire,Client
+1,Produit B,,,Client 1
+2,Produit A,4.0,50.0,Client 1
+3,Produit C,,20.0,
+4,Produit A,,50.0,Client 3
+5,,10.0,20.0,Client 3
+6,Produit B,3.0,50.0,Client 1
+7,,,15.0,Client 2
+8,Produit B,6.0,20.0,Client 1
+9,Produit B,,,Client 2
+10,,,20.0,Client 3
+11,Produit B,9.0,15.0,Client 1
+12,Produit A,7.0,15.0,
+13,Produit C,4.0,,Client 2
+14,Produit A,,20.0,Client 3
+15,,8.0,,
+16,Produit A,,,Client 1
+17,Produit B,10.0,15.0,Client 1
+18,Produit C,2.0,50.0,Client 1
+19,Produit C,,50.0,
+20,Produit C,4.0,,Client 3

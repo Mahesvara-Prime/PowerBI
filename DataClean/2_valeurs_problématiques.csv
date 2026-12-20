@@ -1,0 +1,21 @@
+ID_Commande,Nom_Produit,ID_Produit,Prix,Quantité
+1,produit B,PRODUIT002,10 €,2
+2,PRODUIT C,P003,20 €,10
+3,produit B,P003,50 €,10
+4,Produit D,PRODUIT002,50 €,5
+5,produit B,P003,50 €,10
+6,Produit A,PRODUIT002,10 €,1
+7,produit B,P003,10 €,8
+8,PRODUIT C,P003,15,6
+9,Produit A,P003,10 €,2
+10,Produit A,P003,20 €,6
+11,Produit D,P004,20 €,5
+12,PRODUIT C,P004,10 €,4
+13,Produit D,P003,10 €,10
+14,PRODUIT C,P003,50 €,6
+15,produit B,P003,10 €,1
+16,Produit A,PRODUIT001,50 €,4
+17,Produit D,P004,15,7
+18,Produit D,P004,50 €,1
+19,Produit D,P003,10 €,5
+20,Produit A,P004,50 €,7

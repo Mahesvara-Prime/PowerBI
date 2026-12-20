@@ -1,0 +1,21 @@
+ID_Commande,Nom_Produit,Quantité,Prix_Unitaire,Date_Commande
+1,Produit C,7,,2024-01-13
+2,Produit C,,,
+3,Produit C,4,,Erreur
+4,Produit B,Erreur,Erreur,
+5,Produit A,Erreur,Erreur,2024-01-27
+6,Produit A,Erreur,Erreur,2024-01-04
+7,Produit A,10,20.0,2024-01-11
+8,Produit A,3,20.0,2024-01-09
+9,Produit A,1,50.0,
+10,Produit B,4,50.0,
+11,Produit B,Erreur,Erreur,2024-01-02
+12,Produit A,9,20.0,
+13,Produit C,,20.0,2024-01-31
+14,Produit C,8,,Erreur
+15,Produit A,Erreur,20.0,2024-01-09
+16,Produit B,5,,2024-01-10
+17,Produit B,,50.0,Erreur
+18,Produit C,,50.0,
+19,Produit B,,50.0,
+20,Produit C,4,50.0,Erreur
